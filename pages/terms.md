@@ -3,11 +3,11 @@ layout: page
 title: Conditions d'utilisation
 ---
 
-Le texte suivant a été mis à jour pour la dernière fois le 14 novembre 2026.
+Le texte suivant a été mis à jour pour la dernière fois le 10 décembre 2026.
 
 Kurage Studios n'est pas une société mais la personne Aurélien Drouet.
 
-Kurage Studios propose pour les jeu suivants:
+Kurage Studios propose les jeux suivants:
 - Pretty Flower
 - Paulo
 - Kid Odysseus
@@ -16,6 +16,7 @@ Kurage Studios propose pour les jeu suivants:
 - Pipe Maze AR
 - Tetropaint
 - Block Hole
+- Drawfall
 
 ## 1. À propos de ces conditions
 
@@ -82,6 +83,8 @@ Kurage Studios propose pour les jeu suivants:
 
 6.3- Site web : notre site (https://kuragestudios.github.io), y compris les versions navigateur de nos Jeux, utilise Cloudflare Web Analytics pour mesurer sa fréquentation. Ce service ne dépose aucun cookie, ne collecte aucune donnée personnelle et ne suit pas les visiteurs d'un site à l'autre ; il fournit uniquement des statistiques agrégées (nombre de visites, pages consultées, pays, type de navigateur). Aucun autre outil de suivi ou de publicité n'est utilisé sur le site. Les boutons de partage vers Facebook et X sont de simples liens : aucune donnée n'est transmise à ces services tant que vous ne cliquez pas dessus.
 
+6.4- **Drawfall (Android, Windows, macOS)** : Drawfall ne collecte, ne stocke à distance et ne partage aucune donnée personnelle. Le jeu fonctionne entièrement hors ligne, ne nécessite aucun compte, ne contient aucune publicité, aucun achat intégré et aucun SDK d'analyse ou de suivi tiers. Vos réglages et meilleurs scores sont enregistrés uniquement en local sur votre appareil.
+
 ## 7. Exclusions et limitations de responsabilité
 
 7.1- Nous rejetons toute responsabilité au titre des éléments suivants:
@@ -129,4 +132,4 @@ Kurage Studios propose pour les jeu suivants:
 
 ## 15. Questions relatives aux présentes conditions
 
-15.1- Pour toute question concernant les présentes conditions ou nos Jeux, contactez-nous par e-mail à l'adresse kurage.studios[at]gmail.com.
+15.1- Pour toute question concernant les présentes conditions ou nos Jeux, contactez-nous par e-mail à l'adresse kuragestudios@gmail.com.
