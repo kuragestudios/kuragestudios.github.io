@@ -2,7 +2,7 @@
 layout: default
 ---
 
-{% assign game = site.games[page.game-id] %}
+{% assign game = site.games | where: "uid", page.game-id | first %}
 
 <article class="presskit">
 
@@ -16,6 +16,10 @@ layout: default
             {% if game.site_url %}
             <p class="presskit-notice"><a href="{{ game.site_url }}" target="_blank" rel="noopener">◆ Visit the official {{ game.title }} page</a></p>
             {% endif %}
+            {% elsif game.superseded_by %}
+            <p class="presskit-notice">⚠ This game is archived and no longer available for download — it has been superseded by <a href="{{ '/press-kit/' | append: game.superseded_by | append: '/' | prepend: site.baseurl }}">{{ game.superseded_title | default: game.superseded_by }} →</a></p>
+            {% elsif game.status_notice %}
+            <p class="presskit-notice">{{ game.status_notice }}</p>
             {% else %}
             <p class="presskit-notice">⚠ This game is no longer available for download. This press kit is kept as a historical archive.</p>
             {% endif %}
@@ -36,6 +40,9 @@ layout: default
                         <dt>Publisher</dt><dd>{{ game.publisher }}</dd>
                         <dt>Release</dt><dd>{{ game.date | date: '%B %Y' }}</dd>
                         <dt>Platforms</dt><dd>{{ game.platforms | join: ', ' }}</dd>
+                        {% if game.price %}
+                        <dt>Price</dt><dd>{{ game.price }}</dd>
+                        {% endif %}
                     </dl>
                 </div>
                 <div class="presskit-info-block">
@@ -43,6 +50,11 @@ layout: default
                     <dl>
                         {% if game.site_url %}
                         <dt>Game Page</dt><dd><a href="{{ game.site_url }}" target="_blank" rel="noopener">{{ game.site_url }}</a></dd>
+                        {% endif %}
+                        {% if game.status_notice and game.stores %}
+                        {% for store in game.stores %}
+                        <dt>{{ site.stores[store.name].title | default: store.name }}</dt><dd><a href="{{ store.url }}" target="_blank" rel="noopener">{{ store.url }}</a></dd>
+                        {% endfor %}
                         {% endif %}
                         <dt>Website</dt><dd><a href="{{ site.url }}">{{ site.title }}</a></dd>
                         {% for social in site.socials %}

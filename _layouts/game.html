@@ -6,7 +6,7 @@
     <body id="page-top" class="index">
 
     <div class="container">
-        {% assign game = site.games[page.game-id] %}
+        {% assign game = site.games | where: "uid", page.game-id | first %}
         {% include game.html game=game %}
     </div>
 

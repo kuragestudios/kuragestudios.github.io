@@ -2,11 +2,13 @@
 uid: 6
 name: tetropaint
 title: Tetropaint
-description: Touch and draw tetrominos! Up to 4 players over local Wi-Fi.
+description: "Touch and draw tetrominos! Archived — superseded by Drawfall."
 category: Puzzle
 date: April 2019
 developer: Aurelien Drouet
 publisher: Kurage Studios
+superseded_by: drawfall
+superseded_title: Drawfall
 story: Rediscover the world-famous game you know and love, with an innovative way to play. Just touch and draw tetrominos. Keep your lines clear and keep your cool as things heat up in this puzzle game that’s easy to pick up, but difficult to master. Tetropaint has reimagined the way you play and let you share this experience with your friends. Multiplayer is supported in local Wi-Fi up to 4 players simultaneously!
 features:
   - innovative gameplay using touch gestures
@@ -25,14 +27,8 @@ platforms:
   - Windows
   - iOS
   - Android
-stores:
-  - name: itch-io
-    url: https://kuragestudios.itch.io/tetropaint
-  - name: app-store
-    url: https://itunes.apple.com/us/app/tetropaint/id1458252214
-  - name: google-play
-    url: https://play.google.com/store/apps/details?id=com.studiokurage.tetromino
-price: Free in the browser, paid Mac / Windows downloads on itch.io
+stores: []
+price: Archived (superseded by Drawfall)
 socials:
   - twitter
   - facebook
@@ -74,4 +70,6 @@ versions:
     description: Initial release
   - number: 1.1
     description: Web, macOS and Windows release. Portrait and landscape support, mouse controls.
+  - number: Archived
+    description: Retired from all stores and superseded by Drawfall (2026).
 ---
