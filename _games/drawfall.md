@@ -51,33 +51,37 @@ thumbnail: /images/drawfall/thumbnail.png
 logo: /images/drawfall/logo.png
 icon: /images/drawfall/icon.png
 previews:
-  - YBOdyX_4_rI
+  - wEXofM_nbjg
 images:
   - url: /images/drawfall/landscape-01-title.jpg
     alt: Drawfall — Animated Laser Title Screen
-  - url: /images/drawfall/landscape-02-play.jpg
+  - url: /images/drawfall/landscape-02-draw.jpg
     alt: Drawfall — Draw Your Own Pieces
   - url: /images/drawfall/landscape-03-fever.jpg
     alt: Drawfall — FEVER x3 & Multipliers
   - url: /images/drawfall/landscape-04-items.jpg
     alt: Drawfall — Catch Capsules & Stock 3 Items
-  - url: /images/drawfall/landscape-05-boss.jpg
+  - url: /images/drawfall/landscape-05-rush.jpg
+    alt: Drawfall — Chain & Explode Overdrive
+  - url: /images/drawfall/landscape-06-boss.jpg
     alt: Drawfall — Boss Battle vs GLITCH
-  - url: /images/drawfall/landscape-06-looks.jpg
+  - url: /images/drawfall/landscape-07-styles.jpg
     alt: Drawfall — 4 Neon Looks & Piece Styles
 screenshots:
   - url: /images/drawfall/landscape-01-title.jpg
     alt: Drawfall — Title Screen (Landscape)
-  - url: /images/drawfall/landscape-02-play.jpg
-    alt: Drawfall — Gameplay (Landscape)
+  - url: /images/drawfall/landscape-02-draw.jpg
+    alt: Drawfall — Draw Your Pieces (Landscape)
   - url: /images/drawfall/landscape-03-fever.jpg
     alt: Drawfall — FEVER x3 (Landscape)
   - url: /images/drawfall/landscape-04-items.jpg
-    alt: Drawfall — Items & Capsules (Landscape)
-  - url: /images/drawfall/landscape-05-boss.jpg
-    alt: Drawfall — Boss GLITCH (Landscape)
-  - url: /images/drawfall/landscape-06-looks.jpg
-    alt: Drawfall — 4 Neon Looks (Landscape)
+    alt: Drawfall — Catch Capsules (Landscape)
+  - url: /images/drawfall/landscape-05-rush.jpg
+    alt: Drawfall — Chain & Explode (Landscape)
+  - url: /images/drawfall/landscape-06-boss.jpg
+    alt: Drawfall — Face GLITCH (Landscape)
+  - url: /images/drawfall/landscape-07-styles.jpg
+    alt: Drawfall — 4 Neon Styles (Landscape)
   - url: /images/drawfall/phone-01-title.jpg
     alt: Drawfall — Title Screen (Portrait)
   - url: /images/drawfall/phone-02-draw.jpg
@@ -85,15 +89,13 @@ screenshots:
   - url: /images/drawfall/phone-03-fever.jpg
     alt: Drawfall — FEVER x3 (Portrait)
   - url: /images/drawfall/phone-04-items.jpg
-    alt: Drawfall — Catch Items (Portrait)
-  - url: /images/drawfall/phone-05-events.jpg
-    alt: Drawfall — Dynamic Events (Portrait)
+    alt: Drawfall — Catch Capsules (Portrait)
+  - url: /images/drawfall/phone-05-rush.jpg
+    alt: Drawfall — Chain & Explode (Portrait)
   - url: /images/drawfall/phone-06-boss.jpg
     alt: Drawfall — Face GLITCH (Portrait)
-  - url: /images/drawfall/phone-07-spray.jpg
-    alt: Drawfall — Spray & Cascade (Portrait)
-  - url: /images/drawfall/phone-08-looks.jpg
-    alt: Drawfall — Four Neon Styles (Portrait)
+  - url: /images/drawfall/phone-07-styles.jpg
+    alt: Drawfall — 4 Neon Styles (Portrait)
 testimonials:
 versions:
   - number: 1.0
