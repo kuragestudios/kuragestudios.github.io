@@ -47,29 +47,45 @@ thumbnail: /images/pipe-maze-3d/thumbnail.png
 logo: /images/pipe-maze-3d/logo.png
 icon: /images/pipe-maze-3d/icon.png
 images:
-  - url: /images/pipe-maze-3d/carousel-title.jpg
-    alt: Title
-  - url: /images/pipe-maze-3d/carousel-solve.jpg
-    alt: Solve true 3D Mazes
-  - url: /images/pipe-maze-3d/carousel-everyday.jpg
-    alt: Everyday play a new maze
-  - url: /images/pipe-maze-3d/carousel-enjoy.jpg
-    alt: Enjoy graphic themes
-  - url: /images/pipe-maze-3d/carousel-train.jpg
-    alt: Train your brain
+  - url: /images/pipe-maze-3d/landscape-01-dive.jpg
+    alt: Pipe Maze 3D — Dive Into 3D Mazes
+  - url: /images/pipe-maze-3d/landscape-02-roll.jpg
+    alt: Pipe Maze 3D — Roll To The Flag
+  - url: /images/pipe-maze-3d/landscape-03-sphere.jpg
+    alt: Pipe Maze 3D — 10 3D Shapes
+  - url: /images/pipe-maze-3d/landscape-04-pyramid.jpg
+    alt: Pipe Maze 3D — Explore Every Angle
+  - url: /images/pipe-maze-3d/landscape-05-blueprint.jpg
+    alt: Pipe Maze 3D — 26 Visual Themes
+  - url: /images/pipe-maze-3d/landscape-06-daily.jpg
+    alt: Pipe Maze 3D — New Daily Maze
 screenshots:
-  - url: /images/pipe-maze-3d/carousel-title.jpg
-    alt: Title
-  - url: /images/pipe-maze-3d/carousel-solve.jpg
-    alt: Solve true 3D Mazes
-  - url: /images/pipe-maze-3d/carousel-everyday.jpg
-    alt: Everyday Play a new maze
-  - url: /images/pipe-maze-3d/carousel-enjoy.jpg
-    alt: Enjoy graphic themes
-  - url: /images/pipe-maze-3d/carousel-train.jpg
-    alt: Train your brain
+  - url: /images/pipe-maze-3d/landscape-01-dive.jpg
+    alt: Pipe Maze 3D — Dive Into 3D Mazes (Landscape)
+  - url: /images/pipe-maze-3d/landscape-02-roll.jpg
+    alt: Pipe Maze 3D — Roll To The Flag (Landscape)
+  - url: /images/pipe-maze-3d/landscape-03-sphere.jpg
+    alt: Pipe Maze 3D — 10 3D Shapes (Landscape)
+  - url: /images/pipe-maze-3d/landscape-04-pyramid.jpg
+    alt: Pipe Maze 3D — Explore Every Angle (Landscape)
+  - url: /images/pipe-maze-3d/landscape-05-blueprint.jpg
+    alt: Pipe Maze 3D — 26 Visual Themes (Landscape)
+  - url: /images/pipe-maze-3d/landscape-06-daily.jpg
+    alt: Pipe Maze 3D — New Daily Maze (Landscape)
+  - url: /images/pipe-maze-3d/phone-01-dive.jpg
+    alt: Pipe Maze 3D — Dive Into 3D Mazes (Portrait)
+  - url: /images/pipe-maze-3d/phone-02-roll.jpg
+    alt: Pipe Maze 3D — Roll To The Flag (Portrait)
+  - url: /images/pipe-maze-3d/phone-03-sphere.jpg
+    alt: Pipe Maze 3D — 10 3D Shapes (Portrait)
+  - url: /images/pipe-maze-3d/phone-04-pyramid.jpg
+    alt: Pipe Maze 3D — Explore Every Angle (Portrait)
+  - url: /images/pipe-maze-3d/phone-05-blueprint.jpg
+    alt: Pipe Maze 3D — 26 Visual Themes (Portrait)
+  - url: /images/pipe-maze-3d/phone-06-daily.jpg
+    alt: Pipe Maze 3D — New Daily Maze (Portrait)
 previews:
-  - ea3AvLVRcl8
+  - IsJF_FQDu8M
 testimonials:
   - author: FelixEnFeu
     message: Windows 95 nostalgia!
