@@ -72,7 +72,7 @@ screenshots:
   - url: /images/paulo/animation-03.gif
     alt: Animation 03
 previews:
-  - xp6RN9XDwVo
+  - gIwyp_-ey08
 testimonials:
   - author: Mahrez
     message: Best game! Must have if you like retro game!
