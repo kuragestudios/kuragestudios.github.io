@@ -3,7 +3,7 @@ layout: page
 title: Conditions d'utilisation
 ---
 
-Le texte suivant a été mis à jour pour la dernière fois le 10 décembre 2026.
+Le texte suivant a été mis à jour pour la dernière fois le 25 décembre 2026.
 
 Kurage Studios n'est pas une société mais la personne Aurélien Drouet.
 
@@ -84,6 +84,8 @@ Kurage Studios propose les jeux suivants:
 6.3- Site web : notre site (https://kuragestudios.github.io), y compris les versions navigateur de nos Jeux, utilise Cloudflare Web Analytics pour mesurer sa fréquentation. Ce service ne dépose aucun cookie, ne collecte aucune donnée personnelle et ne suit pas les visiteurs d'un site à l'autre ; il fournit uniquement des statistiques agrégées (nombre de visites, pages consultées, pays, type de navigateur). Aucun autre outil de suivi ou de publicité n'est utilisé sur le site. Les boutons de partage vers Facebook et X sont de simples liens : aucune donnée n'est transmise à ces services tant que vous ne cliquez pas dessus.
 
 6.4- **Drawfall (Android, Windows, macOS)** : Drawfall ne collecte, ne stocke à distance et ne partage aucune donnée personnelle. Le jeu fonctionne entièrement hors ligne, ne nécessite aucun compte, ne contient aucune publicité, aucun achat intégré et aucun SDK d'analyse ou de suivi tiers. Vos réglages et meilleurs scores sont enregistrés uniquement en local sur votre appareil.
+
+6.5- **Pipe Maze 3D (Android, Windows, macOS)** : Pipe Maze 3D ne collecte, ne stocke à distance et ne partage aucune donnée personnelle. Le jeu fonctionne hors ligne, ne nécessite aucun compte, ne contient aucune publicité et aucun SDK d'analyse ou de suivi tiers. Vos réglages, votre progression et les labyrinthes quotidiens en cache sont enregistrés uniquement en local sur votre appareil. Sur Android, l'achat intégré optionnel permettant de débloquer la version complète est traité exclusivement par Google Play Billing, sans collecte de données personnelles par Kurage Studios.
 
 ## 7. Exclusions et limitations de responsabilité
 
