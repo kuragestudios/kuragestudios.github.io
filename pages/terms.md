@@ -87,6 +87,10 @@ Kurage Studios propose les jeux suivants:
 
 6.5- **Pipe Maze 3D (Android, Windows, macOS)** : Pipe Maze 3D ne collecte, ne stocke à distance et ne partage aucune donnée personnelle. Le jeu fonctionne hors ligne, ne nécessite aucun compte, ne contient aucune publicité et aucun SDK d'analyse ou de suivi tiers. Vos réglages, votre progression et les labyrinthes quotidiens en cache sont enregistrés uniquement en local sur votre appareil. Sur Android, l'achat intégré optionnel permettant de débloquer la version complète est traité exclusivement par Google Play Billing, sans collecte de données personnelles par Kurage Studios.
 
+6.6- **Paulo (Android, Windows, macOS)** : Paulo ne collecte, ne stocke à distance et ne partage aucune donnée personnelle. Le jeu fonctionne entièrement hors ligne, ne nécessite aucun compte, ne contient aucune publicité, aucun achat intégré et aucun SDK d'analyse ou de suivi tiers. Vos réglages, scores et costumes sont enregistrés uniquement en local sur votre appareil.
+
+6.7- Notre politique de confidentialité dédiée est également consultable directement à l'adresse https://kuragestudios.github.io/pages/privacy/.
+
 ## 7. Exclusions et limitations de responsabilité
 
 7.1- Nous rejetons toute responsabilité au titre des éléments suivants:
