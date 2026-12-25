@@ -4,7 +4,13 @@
     <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
     <meta name="viewport" content="width=device-width">
     <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    {% if page.layout == 'game' %}
+    {% assign canonical_game = site.games | where: "uid", page.game-id | first %}
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="{% if canonical_game.site_url %}{{ canonical_game.site_url }}{% elsif canonical_game %}{{ '/press-kit/' | append: canonical_game.name | append: '/' | prepend: site.baseurl | prepend: site.url }}{% else %}{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}{% endif %}">
+    {% else %}
     <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+    {% endif %}
 
 
     <!-- Custom CSS & Bootstrap Core CSS - Uses Bootswatch Flatly Theme: http://bootswatch.com/flatly/ -->

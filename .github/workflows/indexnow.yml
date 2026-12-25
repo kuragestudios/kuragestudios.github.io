@@ -1,0 +1,35 @@
+name: Ping IndexNow
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for GitHub Pages deploy
+        run: sleep 45
+
+      - name: Notify IndexNow (Bing, Yandex, Seznam)
+        run: |
+          curl -fsSL -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{
+              "host": "kuragestudios.github.io",
+              "key": "a7c4e9f281b64d3ea5029c7f18b4d6e2",
+              "keyLocation": "https://kuragestudios.github.io/a7c4e9f281b64d3ea5029c7f18b4d6e2.txt",
+              "urlList": [
+                "https://kuragestudios.github.io/",
+                "https://kuragestudios.github.io/drawfall/",
+                "https://kuragestudios.github.io/just-maths/",
+                "https://kuragestudios.github.io/just-maths/play/",
+                "https://kuragestudios.github.io/kid-odysseus/",
+                "https://kuragestudios.github.io/kid-odysseus/play/",
+                "https://kuragestudios.github.io/paulo/",
+                "https://kuragestudios.github.io/paulo/play/",
+                "https://kuragestudios.github.io/pipe-maze-3d/",
+                "https://kuragestudios.github.io/pipe-maze-3d/play/"
+              ]
+            }'
