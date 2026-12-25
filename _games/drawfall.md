@@ -7,6 +7,7 @@ category: Arcade Puzzle
 date: December 2026
 developer: Aurelien Drouet
 publisher: Kurage Studios
+site_url: https://kuragestudios.github.io/drawfall/
 status_notice: "◆ Launching on Google Play & itch.io ($2.99 USD) — Touch, Keyboard, Mouse & Gamepad"
 story: "Tired of waiting for the right puzzle piece to drop? In Drawfall, you trace the exact shape you need! Drag across any 4 connected cells at the bottom of the 9-wide neon grid to paint your own piece and fire it straight up into the descending wall. Fill a row to shatter it, chain clears to build unstoppable combos, ignite FEVER x3, catch falling item capsules, and survive an escalating gauntlet of dynamic events and rogue AI boss battles against GLITCH."
 features:

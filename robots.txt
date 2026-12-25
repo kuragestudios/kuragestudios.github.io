@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kuragestudios.github.io/sitemap.xml
+Sitemap: https://kuragestudios.github.io/drawfall/sitemap.xml
+Sitemap: https://kuragestudios.github.io/just-maths/sitemap.xml
+Sitemap: https://kuragestudios.github.io/kid-odysseus/sitemap.xml
+Sitemap: https://kuragestudios.github.io/paulo/sitemap.xml
+Sitemap: https://kuragestudios.github.io/pipe-maze-3d/sitemap.xml
