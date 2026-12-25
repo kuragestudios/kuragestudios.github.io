@@ -58,7 +58,7 @@ screenshots:
   - url: /images/just-maths/carousel-improve.jpg
     alt: Improve your mental acuity
 previews:
-  - z15OvVxvb6k
+  - bdP2aQgNir0
 testimonials:
   - author: Bret
     message: Very clever. Anyone who likes puzzle games should get a kick out of this.
