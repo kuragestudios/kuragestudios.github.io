@@ -74,7 +74,7 @@ screenshots:
   - url: /images/kid-odysseus/animation-05.gif
     alt: Animation 05
 previews:
-  - GdV5L1pPlcc
+  - GTqpt0TSz2Y
 testimonials:
   - author: Eddy
     message: Fun take on a classic, with interesting progression. Support is also responsive and effective. 5/5 will play again.
@@ -89,4 +89,6 @@ versions:
     description: Add 4 new maps.
   - number: 1.3
     description: Web, macOS and Windows release. Portrait and landscape support, keyboard and gamepad controls.
+  - number: 1.4
+    description: Android update with 3 free mazes and one-time Full Game unlock, improved touch controls and UI polish.
 ---
