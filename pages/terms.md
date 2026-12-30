@@ -3,7 +3,7 @@ layout: page
 title: Conditions d'utilisation
 ---
 
-Le texte suivant a été mis à jour pour la dernière fois le 25 décembre 2026.
+Le texte suivant a été mis à jour pour la dernière fois le 30 décembre 2026.
 
 Kurage Studios n'est pas une société mais la personne Aurélien Drouet.
 
@@ -89,7 +89,9 @@ Kurage Studios propose les jeux suivants:
 
 6.6- **Paulo (Android, Windows, macOS)** : Paulo ne collecte, ne stocke à distance et ne partage aucune donnée personnelle. Le jeu fonctionne entièrement hors ligne, ne nécessite aucun compte, ne contient aucune publicité, aucun achat intégré et aucun SDK d'analyse ou de suivi tiers. Vos réglages, scores et costumes sont enregistrés uniquement en local sur votre appareil.
 
-6.7- Notre politique de confidentialité dédiée est également consultable directement à l'adresse https://kuragestudios.github.io/pages/privacy/.
+6.7- **Kid Odysseus (Android, Windows, macOS)** : Kid Odysseus ne collecte, ne stocke à distance et ne partage aucune donnée personnelle. Le jeu fonctionne hors ligne, ne nécessite aucun compte, ne contient aucune publicité et aucun SDK d'analyse ou de suivi tiers. Vos réglages, scores, labyrinthes débloqués, chapeaux et palettes sont enregistrés uniquement en local sur votre appareil. Sur Android, l'achat intégré optionnel permettant de débloquer le jeu complet (les 16 labyrinthes) est traité exclusivement par Google Play Billing, sans collecte de données personnelles par Kurage Studios.
+
+6.8- Notre politique de confidentialité dédiée est également consultable directement à l'adresse https://kuragestudios.github.io/pages/privacy/.
 
 ## 7. Exclusions et limitations de responsabilité
 

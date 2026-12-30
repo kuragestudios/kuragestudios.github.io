@@ -3,7 +3,7 @@ layout: page
 title: Privacy Policy
 ---
 
-Last updated: December 25, 2026.
+Last updated: December 30, 2026.
 
 This Privacy Policy describes how **Kurage Studios** (independent developer **Aurélien Drouet**, contact: [kuragestudios@gmail.com](mailto:kuragestudios@gmail.com)) handles information across our games and website (`https://kuragestudios.github.io`).
 
@@ -14,7 +14,6 @@ Games covered by this Privacy Policy:
 - **Drawfall**
 - **Just Maths**
 - **Pretty Flower**
-- **Kid Odysseus**
 - **Pipe Maze AR**
 - **Tetropaint**
 - **Block Hole**
@@ -58,7 +57,7 @@ Our website, including browser versions of our games, uses **Cloudflare Web Anal
 ---
 
 ## 2. Data Retention & Deletion
-For offline games (**Pipe Maze 3D**, **Paulo**, **Drawfall**), all game data is stored locally on your device and is deleted automatically when you clear app data or uninstall the application. If you have contacted us by email and wish to have your correspondence deleted, email [kuragestudios@gmail.com](mailto:kuragestudios@gmail.com).
+For offline games (**Pipe Maze 3D**, **Paulo**, **Kid Odysseus**, **Drawfall**), all game data is stored locally on your device and is deleted automatically when you clear app data or uninstall the application. If you have contacted us by email and wish to have your correspondence deleted, email [kuragestudios@gmail.com](mailto:kuragestudios@gmail.com).
 
 ## 3. Children's Privacy
 We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).
@@ -73,7 +72,7 @@ For any questions regarding this Privacy Policy, please contact **Aurélien Drou
 
 ## Politique de confidentialité (Français)
 
-Dernière mise à jour : 25 décembre 2026.
+Dernière mise à jour : 30 décembre 2026.
 
 **Kurage Studios** (développeur indépendant **Aurélien Drouet**, contact : [kuragestudios@gmail.com](mailto:kuragestudios@gmail.com)) s'engage à respecter votre vie privée.
 
