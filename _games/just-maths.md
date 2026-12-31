@@ -24,6 +24,10 @@ play_url: https://kuragestudios.github.io/just-maths/play/
 stores:
   - name: web
     url: https://kuragestudios.github.io/just-maths/play/
+  - name: itch-io
+    url: https://kuragestudios.itch.io/just-maths
+  - name: google-play
+    url: https://play.google.com/store/apps/details?id=com.studiokurage.maths
 price: Free in your browser
 socials:
   - twitter
